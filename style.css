@@ -1,0 +1,31 @@
+body {
+    margin: 20px;
+    
+
+}
+.profile-img{
+    width: 150px;
+}
+.businesscard-div {
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 450px;
+    margin: 30px auto;
+    text-align: center;
+    background-color:#97EAD2 ;
+    color: #4B2142;
+    border-bottom:6px solid #74226C;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+
+
+/* utility class */
+.border-dotted {
+    border: dotted blue 1px;
+}
+.italic {
+    font-style: italic;
+}
